@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Charity DAO</title>
+  </head>
+  <body style="font-family: Arial, sans-serif; margin: 20px;">
+    <h1>Charity DAO - DApp</h1>
+    
+    <!-- connesione wallett -->
+    <div>
+      <button id="connectButton">Connetti MetaMask</button>
+      <p>Status: <span id="status">Non connesso</span></p>
+    </div>
+    <hr/>
+
+    <!-- donazione -->
+    <div>
+      <h2>1. Fai una Donazione</h2>
+      <input type="text" id="donationAmount" placeholder="Importo in Ether" />
+      <button id="donateButton">Dona e ottieni NFT</button>
+      <p>Cassa totale DAO: <span id="totalDonations">0</span></p>
+    </div>
+    <hr/>
+
+    <!-- crea proposta -->
+    <div>
+      <h2>2. Crea una Proposta</h2>
+      <input type="text" id="charityAddress" placeholder="Indirizzo Ente (0x...)" /><br/><br/>
+      <input type="text" id="proposalAmount" placeholder="Importo (ETH)" /><br/><br/>
+      <input type="text" id="proposalDesc" placeholder="Descrizione" /><br/><br/>
+      <button id="createProposalButton">Crea Proposta</button>
+    </div>
+    <hr/>
+
+    <!-- voto ed esecuzione -->
+    <div>
+      <h2>3. Vota ed Esegui Proposta</h2>
+      <input type="number" id="proposalId" placeholder="ID Proposta (es. 0)" />
+      <button id="voteButton">Vota Proposta</button>
+      <button id="executeButton">Esegui Proposta</button>
+    </div>
+
+    
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
